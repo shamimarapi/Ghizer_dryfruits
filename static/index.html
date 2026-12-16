@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1512">
+  <meta name="description" content="Shop Ghizer dry fruits from Gilgit-Baltistan: apricots, mulberries, walnuts, honey and more.">
+  <title>Faam — Ghizer Dry Fruits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=5">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="announcement">From Ghizer, Gilgit-Baltistan <span aria-hidden="true">·</span> Free delivery on orders over PKR 5,000</div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Faam Organic Harvest home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42" fill="none"><path d="M21 36V17M21 24C10 24 7 17 7 9c9 0 14 4 14 15ZM21 20c0-9 5-14 14-14 0 8-3 15-14 15" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="m12 31 9 5 9-5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-copy"><strong>FAAM</strong><small>GHIZER · GILGIT-BALTISTAN</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop dry fruits</a><a href="#story">Our story</a><a href="#our-approach">Our approach</a>
+    </nav>
+    <form class="header-search" id="search-form" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+      <input id="search-input" type="search" placeholder="Search the harvest..." aria-label="Search products">
+      <button type="submit" class="sr-only">Search</button>
+    </form>
+    <div class="header-actions">
+      <button class="icon-button account-button" id="account-button" aria-label="Sign in">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.7 2.8-5.5 7-5.5s6.5 1.8 7 5.5"/></svg>
+      </button>
+      <button class="icon-button bag-button" id="cart-open" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span class="bag-count" id="cart-count">0</span>
+      </button>
+      <button class="icon-button menu-button" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Close-up photograph of sun-dried apricots"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> A HARVEST FROM GILGIT-BALTISTAN</p>
+        <h1>A taste of<br><em>Ghizer.</em></h1>
+        <p class="hero-description">Sun-dried apricots, mulberries, walnuts and pantry favourites from the northern valleys. Good produce, selected with care and packed for home.</p>
+        <a class="button button-light" href="#shop">Shop the harvest <span aria-hidden="true">→</span></a>
+        <div class="hero-note">Ghizer harvest <span aria-hidden="true">·</span> Delivery across Pakistan</div>
+      </div>
+      <div class="hero-caption">G H I Z E R &nbsp;·&nbsp; G I L G I T - B A L T I S T A N</div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our promise">
+      <span>Gilgit-Baltistan harvest</span><i></i><span>Real dry-fruit favourites</span><i></i><span>Packed with care</span><i></i><span>Delivered across Pakistan</span>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">FROM THE GILGIT-BALTISTAN HARVEST</p><h2>Shop by <em>favourite.</em></h2></div>
+        <a class="text-link" href="#shop">View all products <span>→</span></a>
+      </div>
+      <div class="category-grid" id="category-grid" aria-live="polite">
+        <p class="loading-note">Gathering the harvest...</p>
+      </div>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading shop-heading">
+        <div><p class="eyebrow">THE FAAM COLLECTION</p><h2>Dry fruits from <em>Ghizer.</em></h2></div>
+        <div class="shop-controls">
+          <label class="sr-only" for="sort-products">Sort products</label>
+          <select id="sort-products"><option value="featured">Featured</option><option value="newest">Newest first</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option><option value="name">Name A–Z</option></select>
+        </div>
+      </div>
+      <div class="filter-row" id="filter-row" aria-label="Filter by category"></div>
+      <div class="product-grid" id="product-grid" aria-live="polite">
+        <p class="loading-note">A moment while we set the table...</p>
+      </div>
+      <p class="empty-note hidden" id="empty-products">Nothing in the basket of results just yet. Try another search.</p>
+      <div class="center-action"><a href="#shop" class="button button-outline" id="clear-filters">Show all products</a></div>
+    </section>
+
+    <section class="origin-banner" id="story">
+      <div class="origin-photo" role="img" aria-label="A real photograph of a high mountain valley"></div>
+      <div class="origin-copy">
+        <p class="eyebrow">OUR HOME IN THE NORTH</p>
+        <h2>From Ghizer,<br>with <em>care.</em></h2>
+        <p>In Gilgit-Baltistan, apricots, mulberries, apples and nuts are part of the season and the table. Faam brings these familiar valley favourites together for homes across Pakistan.</p>
+        <a class="text-link" href="#our-approach">How we choose <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section promise-section" id="why-ghizer">
+      <div class="section-heading centered-heading">
+        <p class="eyebrow">THE FAAM WAY</p><h2>Good produce.<br><em>No fuss.</em></h2>
+      </div>
+      <div class="promise-grid">
+        <article class="promise-card"><span class="promise-icon">01</span><h3>Valley favourites</h3><p>Apricots, mulberries, apples and nuts familiar to the region.</p></article>
+        <article class="promise-card"><span class="promise-icon">02</span><h3>Easy to choose</h3><p>Clear product details, package sizes and prices before you order.</p></article>
+        <article class="promise-card"><span class="promise-icon">03</span><h3>Ready to share</h3><p>Pantry staples for everyday tea, family visits and thoughtful gifts.</p></article>
+      </div>
+    </section>
+
+    <section class="section harvest-section" id="our-approach">
+      <div class="section-heading centered-heading"><p class="eyebrow">FROM OUR PLACE TO YOURS</p><h2>Made for the <em>everyday.</em></h2></div>
+      <div class="harvest-grid">
+        <article class="harvest-card"><span>01 / THE HARVEST</span><h3>Seasonal favourites</h3><p>Browse dry fruits and pantry staples connected to the harvests of Gilgit-Baltistan.</p></article>
+        <article class="harvest-card"><span>02 / YOUR ORDER</span><h3>Choose your size</h3><p>Compare available pack sizes and prices, then add your selection to the bag.</p></article>
+        <article class="harvest-card"><span>03 / AT HOME</span><h3>Share the good stuff</h3><p>Stock up for tea, keep a snack close, or send a box to someone you love.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">NOTES FROM GHIZER</p><h2>Stay close to the harvest.</h2><p>New arrivals, seasonal favourites and updates from Faam.</p></div>
+      <form class="newsletter-form" id="newsletter-form"><label class="sr-only" for="newsletter-email">Your email address</label><input id="newsletter-email" type="email" placeholder="Your email address" required><button type="submit">Subscribe <span>→</span></button><small id="newsletter-message">Occasional updates from Faam. Unsubscribe any time.</small></form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="#"><span class="brand-mark"><svg viewBox="0 0 42 42" fill="none"><path d="M21 36V17M21 24C10 24 7 17 7 9c9 0 14 4 14 15ZM21 20c0-9 5-14 14-14 0 8-3 15-14 15" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="brand-copy"><strong>FAAM</strong><small>ORGANIC HARVEST</small></span></a><p>Naturally Good.<br>Thoughtfully Harvested.</p></div>
+      <div class="footer-column"><strong>Come on in</strong><a href="#shop">Shop all</a><a href="#categories">Our categories</a><a href="#story">Our story</a></div>
+      <div class="footer-column"><strong>Here to help</strong><a href="#footer-contact">Delivery &amp; returns</a><a href="#footer-contact">Get in touch</a><a href="/api/docs">API documentation</a></div>
+      <div class="footer-contact" id="footer-contact"><strong>A little hello goes a long way</strong><p>Questions about an order?<br>We'd be glad to hear from you.</p><a href="mailto:hello@faamorganicharvest.pk">hello@faamorganicharvest.pk</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> Faam Organic Harvest. Made with care.</span><span>Naturally grown · Thoughtfully packed</span><button class="footer-track" id="track-order-open">Track your order</button></div>
+  </footer>
+
+  <div class="scrim hidden" id="scrim"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Your shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">THE GOOD STUFF</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="close-button" data-close-drawer aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>♡</span><h3>Your bag is taking a breather.</h3><p>There's plenty of goodness waiting for you.</p><button class="button button-dark" data-close-drawer>Take a look around</button></div>
+    <div class="cart-summary hidden" id="cart-summary">
+      <form class="coupon-form" id="coupon-form"><label for="coupon-code">Have a little something extra?</label><div><input id="coupon-code" maxlength="40" placeholder="Enter a code"><button type="submit">Apply</button></div><small id="coupon-message"></small></form>
+      <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">PKR 0</strong></div>
+      <div class="summary-row"><span>Delivery</span><span id="cart-delivery">Calculated at checkout</span></div>
+      <div class="summary-row discount-row hidden" id="discount-row"><span>Little extra</span><span id="cart-discount">− PKR 0</span></div>
+      <div class="summary-total"><span>Total</span><strong id="cart-total">PKR 0</strong></div>
+      <p class="delivery-note" id="delivery-note"></p>
+      <button class="button button-dark checkout-button" id="checkout-open">Continue to checkout <span>→</span></button>
+      <p class="secure-note">Thoughtful packing. Secure order details.</p>
+    </div>
+  </aside>
+
+  <dialog class="modal" id="checkout-modal">
+    <form class="modal-card checkout-card" id="checkout-form">
+      <div class="modal-heading"><div><p class="eyebrow">ALMOST YOURS</p><h2>A good thing is on its way.</h2><p class="modal-intro">Tell us where to send your Faam goodness.</p></div><button type="button" class="close-button" data-close-modal aria-label="Close">×</button></div>
+      <div class="checkout-summary" id="checkout-summary"></div>
+      <div class="form-grid">
+        <label class="full-field">Your name<input name="customer_name" autocomplete="name" required minlength="2" maxlength="160"></label>
+        <label>Phone number<input name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="32" placeholder="+92 300 1234567"></label>
+        <label>Email <span class="optional">(optional)</span><input name="email" type="email" autocomplete="email"></label>
+        <label class="full-field">Delivery address<input name="address_line" autocomplete="street-address" required minlength="5"></label>
+        <label>City<input name="city" autocomplete="address-level2" required minlength="2"></label>
+        <label>Payment method<select name="payment_method" required><option value="cash_on_delivery">Cash on delivery</option><option value="bank_transfer">Bank transfer (instructions after order)</option></select></label>
+        <label class="full-field">A note for us <span class="optional">(optional)</span><textarea name="instructions" rows="2" maxlength="500" placeholder="Anything we should know?"></textarea></label>
+      </div>
+      <div class="payment-note">Bank transfers are confirmed manually. We will share payment instructions after your order — no online payment is taken here.</div>
+      <p class="form-error hidden" id="checkout-error"></p>
+      <button class="button button-dark modal-submit" type="submit">Place my order <span>→</span></button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="product-modal">
+    <div class="modal-card product-detail-card" id="product-detail"></div>
+  </dialog>
+
+  <dialog class="modal" id="confirmation-modal">
+    <div class="modal-card confirmation-card" id="confirmation-content"></div>
+  </dialog>
+
+  <dialog class="modal" id="account-modal">
+    <div class="modal-card account-card">
+      <div class="modal-heading"><div><p class="eyebrow">WELCOME TO THE TABLE</p><h2 id="account-title">Come on in.</h2></div><button type="button" class="close-button" data-close-modal aria-label="Close">×</button></div>
+      <div class="account-tabs" id="account-tabs"><button type="button" class="active" data-auth-mode="login">Sign in</button><button type="button" data-auth-mode="register">Create account</button></div>
+      <form id="account-form">
+        <label class="account-name-field hidden">Your name<input name="full_name" autocomplete="name" minlength="2" maxlength="160"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+        <label class="account-phone-field hidden">Phone number <span class="optional">(optional)</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required minlength="10" maxlength="128"></label>
+        <p class="form-error hidden" id="account-error"></p><button class="button button-dark modal-submit" type="submit" id="account-submit">Sign in <span>→</span></button>
+      </form>
+      <div class="account-signed-in hidden" id="account-signed-in"><p id="account-welcome"></p><button class="button button-outline" id="orders-open">See my orders</button><button class="button button-text" id="admin-open">Open store dashboard</button><button class="button button-text" id="logout-button">Sign out</button><div class="account-orders" id="account-orders"></div></div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="track-modal">
+    <form class="modal-card track-card" id="track-form">
+      <div class="modal-heading"><div><p class="eyebrow">A LITTLE UPDATE</p><h2>Where's my order?</h2><p class="modal-intro">Enter the order number and phone used at checkout.</p></div><button type="button" class="close-button" data-close-modal aria-label="Close">×</button></div>
+      <label>Order number<input name="order_number" required placeholder="FOH-XXXXXXXX"></label><label>Phone number<input name="phone" type="tel" required minlength="7"></label>
+      <p class="form-error hidden" id="track-error"></p><div id="track-result"></div><button class="button button-dark modal-submit" type="submit">Find my order <span>→</span></button>
+    </form>
+  </dialog>
+
+  <dialog class="modal modal-wide" id="admin-modal">
+    <div class="modal-card admin-card">
+      <div class="modal-heading"><div><p class="eyebrow">FAAM ORGANIC HARVEST</p><h2>Your store, at a glance.</h2></div><button type="button" class="close-button" data-close-modal aria-label="Close">×</button></div>
+      <div class="admin-metrics" id="admin-metrics"></div>
+      <div class="admin-columns">
+        <section><h3>Orders to look after</h3><div id="admin-orders" class="admin-list"></div></section>
+        <section><h3>Storehouse &amp; new products</h3><div id="admin-products" class="admin-list"></div><form id="admin-product-form" class="admin-form"><h4>Add a product</h4><label>Product name<input name="name" required></label><div class="admin-form-row"><label>Category<select name="category_id" id="admin-category-select" required></select></label><label>SKU<input name="sku" required></label></div><label>Description<input name="description"></label><div class="admin-form-row"><label>250g price (PKR)<input name="price" type="number" min="0" step="1" required></label><label>250g stock<input name="stock" type="number" min="0" value="10" required></label></div><label>Image URL<input name="image_url" type="url" placeholder="https://..."></label><button class="button button-dark" type="submit">Add to storehouse</button><p class="form-error hidden" id="admin-product-message"></p></form></section>
+      </div>
+      <section class="admin-extra-section"><h3>Categories</h3><div id="admin-categories" class="admin-list admin-category-list"></div></section>
+      <section class="admin-extra-section"><h3>Reviews to approve</h3><div id="admin-reviews" class="admin-list"></div></section>
+      <form id="admin-category-form" class="admin-form inline-admin-form"><h4>Add a category</h4><label>Name<input name="name" required></label><label>Image URL<input name="image_url"></label><button class="button button-outline" type="submit">Add category</button></form>
+      <form id="admin-coupon-form" class="admin-form inline-admin-form"><h4>Create a coupon</h4><label>Code<input name="code" required></label><label>Discount type<select name="discount_type"><option value="percent">Percent</option><option value="fixed">Fixed PKR</option></select></label><label>Discount value<input name="discount_value" type="number" min="1" step="1" required></label><label>Minimum order<input name="minimum_order_pkr" type="number" min="0" value="0"></label><button class="button button-outline" type="submit">Create coupon</button></form>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
