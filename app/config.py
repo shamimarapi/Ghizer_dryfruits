@@ -1,3 +1,4 @@
+import os
 from functools import lru_cache
 
 from pydantic import Field, field_validator, model_validator
@@ -9,7 +10,7 @@ class Settings(BaseSettings):
     environment: str = "development"
     secret_key: str = "development-only-change-me"
     access_token_expire_minutes: int = Field(default=60, ge=1, le=1440)
-    database_url: str = "sqlite:///./ghizer_dev.db"
+    database_url: str = "sqlite:////tmp/ghizer_dev.db" if os.getenv("VERCEL") else "sqlite:///./ghizer_dev.db"
     cors_origins: str = "http://localhost:8000"
     admin_email: str = "admin@faamorganicharvest.pk"
     admin_password: str = ""
